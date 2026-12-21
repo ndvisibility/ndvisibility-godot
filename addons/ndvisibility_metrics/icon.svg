@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" rx="24" fill="#121826"/>
+  <rect x="6" y="6" width="116" height="116" rx="20" fill="none" stroke="#60a5fa" stroke-width="4" stroke-opacity="0.45"/>
+  <text x="64" y="80" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="52" font-weight="800" fill="#f8fafc">ND</text>
+</svg>
